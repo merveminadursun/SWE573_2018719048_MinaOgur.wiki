@@ -11,7 +11,7 @@ WHERE
 ```
 | Cat ID  | Cat Name |
 | ------------- | ------------- |
-| wd:Q28114532  | Nala  |
+| [wd:Q28114532](https://www.wikidata.org/wiki/Q28114532)  | Nala  |
 | wd:Q28114535  | Mr. White |
 | wd:Q28665865	| Мyka
 | wd:Q28792126	|Gli |
