@@ -59,6 +59,8 @@ User and Roles Maintenance Table
 * GSM
 * e-mail (sign in email address wil be shown as default)
 
+User account cannot be activated without filling mandatory inputs.
+
 **Post**
 > Only the users who are defined as a content builder in the system can build a post and share it.
 
@@ -66,7 +68,7 @@ User and Roles Maintenance Table
 > Only the users who are authorized for editing in the system can edit information on posts.
 
 **Recommending Topic**
-> If users provide their area of interests, related topic will be shown in recommended topic section. 
+> If users fill area of interests informatin in user profile form page, related topic will be shown in recommended topic section. 
 
 
 
