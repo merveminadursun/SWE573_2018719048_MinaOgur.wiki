@@ -14,6 +14,39 @@ Staying connected with community members, discovering what is recently going on 
 **Authorization and Roles**
 > Each user must be authorised by the developer with specific authorization objects or roles. Roles are the set of authorization objects. Users can only perform specific operations which are defined in their roles or authorization settings.
 
+Example:
+Authorization Objects Master Table
+
+| Authorization ID  | Authorization Description|
+| ------------- | ------------- |
+| AUTH_DEV | Authorization object for developers |
+| AUTH_EDIT| Authorization object for content editing |
+| AUTH_POST| Authorization object for content building|
+
+Roles Master Table
+
+| Role ID  | Role Description|
+| ------------- | ------------- |
+| ROLE_ALL| Give full authorization for customer authorization objects |
+| ROLE_BUILDER | Give authorization for posting and editing  |
+
+Roles and Authorization Objects Maintenance Table
+
+| Role ID  | Role Description|
+| ------------- | ------------- |
+| ROLE_ALL|  AUTH_DEV |
+| ROLE_ALL| AUTH_POST  |
+| ROLE_ALL| AUTH_EDIT  |
+| ROLE_BUILDER| AUTH_POST  |
+| ROLE_BUILDER| AUTH_EDIT  |
+
+User and Roles Maintenance Table
+
+| User ID  | Role ID|
+| ------------- | ------------- |
+| user1 | ROLE_BUILDER |
+
+
 **Sing In and Login**
 > Each system user must sign in to use the software and they need a valid e-mail address to be a member. They must specify a unique user name and imponderous password to be signed in to the system and keep them to use while logining to the system afterwards. 
 
