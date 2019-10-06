@@ -50,13 +50,23 @@ User and Roles Maintenance Table
 **Sign In and Login**
 > Each system user must sign in to use the software and they need a valid e-mail address to be a member. They must specify a unique user name and imponderous password to be signed in to the system and keep them to use while logining to the system afterwards. 
 
+**User Profile**
+> When users are signed in the system successfully, they are guieded to the user profile form page to input their personal data which are:
+* gender (mandatory)
+* birthday (mandatory)
+* location (mandatory)
+* area of interests
+* GSM
+* e-mail (sign in email address wil be shown as default)
+
 **Post**
 > Only the users who are defined as a content builder in the system can build a post and share it.
 
 **Edit a Post**
 > Only the users who are authorized for editing in the system can edit information on posts.
 
-
+**Recommending Topic**
+> If users provide their area of interests, related topic will be shown in recommended topic section. 
 
 
 
