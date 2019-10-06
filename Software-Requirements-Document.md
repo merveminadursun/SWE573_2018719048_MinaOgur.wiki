@@ -1,4 +1,5 @@
-# PURPOSE
+# INTRODUCTION
+## PURPOSE
 This project will be developed for community to provide them with a social media platform to share information. System will allow users to 
 * **upload** videos, audios, pictures
 * **rate** or **share** to posts
