@@ -47,7 +47,7 @@ User and Roles Maintenance Table
 | user1 | ROLE_BUILDER |
 
 
-**Sing In and Login**
+**Sign In and Login**
 > Each system user must sign in to use the software and they need a valid e-mail address to be a member. They must specify a unique user name and imponderous password to be signed in to the system and keep them to use while logining to the system afterwards. 
 
 **Post**
