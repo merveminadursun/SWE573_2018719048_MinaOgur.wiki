@@ -11,4 +11,20 @@ Staying connected with community members, discovering what is recently going on 
 # 2- OVERALL DESCRIPTION
 # 3- SYSTEM FEATURES AND REQUIREMENTS
 ## 3.1- FUNCTIONAL REQUIREMENTS
+**Authorization and Roles**
+> Each user must be authorised by the developer with specific authorization objects or roles. Roles are the set of authorization objects. Users can only perform specific operations which are defined in their roles or authorization settings.
+
+**Sing In and Login**
+> Each system user must sign in to use the software and they need a valid e-mail address to be a member. They must specify a unique user name and imponderous password to be signed in to the system and keep them to use while logining to the system afterwards. 
+
+**Post**
+> Only the users who are defined as a content builder in the system can build a post and share it.
+
+**Edit a Post**
+> Only the users who are authorized for editing in the system can edit information on posts.
+
+
+
+
+
 ## 3.2- NONFUNCTIONAL REQUIREMENTS
