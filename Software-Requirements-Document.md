@@ -70,6 +70,11 @@ User account cannot be activated without filling mandatory inputs.
 **Recommending Topic**
 > If users fill area of interests informatin in user profile form page, related topic will be shown in recommended topic section. 
 
-
+**Report**
+> Users are able to report or spam posts or other user profiles that aren't following the Community Guidelines of sytem.
+ 
 
 ## 3.2- NONFUNCTIONAL REQUIREMENTS
+
+## 3.3- SYSTEM FEATURES
+ ### 3.3.1- Community Guidelines
