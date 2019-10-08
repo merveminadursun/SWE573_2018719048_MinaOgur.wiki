@@ -63,6 +63,15 @@ User account cannot be activated without filling mandatory inputs.
 
 **Post**
 > Only the users who are defined as a content builder in the system can build a post and share it.
+Followings are some sort of input areas which are expected to fill by users:
+* Category (Academic / Thougth / News / Sales / Advertising etc )
+* Title
+* Audio
+* Video
+* Image
+* Date-Time (filled with current datetime as default)
+
+Depending on the category of post, some other inputs will be visible.
 
 **Edit a Post**
 > Only the users who are authorized for editing in the system can edit information on posts.
@@ -72,9 +81,24 @@ User account cannot be activated without filling mandatory inputs.
 
 **Report**
 > Users are able to report or spam posts or other user profiles that aren't following the [Community Guidelines](https://github.com/merveminadursun/SWE573_2018719048_MinaOgur/wiki/Software-Requirements-Document#331--community-guidelines).
+
+**Direct Messages**
+> Users are able to send a direct message to another user who allowed to accept the receiving direct messages. A user cannot receive a direct messages from people who are blocked by him/her. 
+
+**Block User**
+> Users are able to block another users if they do not want to view their posts.   
  
 
 ## 3.2- NONFUNCTIONAL REQUIREMENTS
+### 3.2.1- Security
+* If a customer has logged into our site and the session is idle for more than 10 minutes, automatically terminate the users session and log them off the system.
+* Users must change the initially assigned login password immediately after the first successful login. Moreover, the initial should never be reused.
+
+### 3.2.2- Performance 
+* Timeout duration for responses will bi maximum 3 minutes.
+
+### 3.2.3- Usability
+* The UI will be user-friendly and every web component (button, text boxes.. ) will be obvious to define intended use.
 
 ## 3.3- SYSTEM FEATURES
  ### 3.3.1- Community Guidelines
