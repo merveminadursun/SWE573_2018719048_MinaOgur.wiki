@@ -100,5 +100,8 @@ Depending on the category of post, some other inputs will be visible.
 ### 3.2.3- Usability
 * The UI will be user-friendly and every web component (button, text boxes.. ) will be obvious to define intended use.
 
+### 3.2.4- Frequency/Severity of Failure
+* There can be no unhandled exceptions from incorrect user input. 
+
 ## 3.3- SYSTEM FEATURES
  ### 3.3.1- Community Guidelines
