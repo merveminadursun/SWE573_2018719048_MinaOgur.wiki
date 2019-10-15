@@ -14,6 +14,14 @@ In this platform, semantic tags have a crucial role to be quick availability for
 
 # 3- SYSTEM FEATURES AND REQUIREMENTS
 ## 3.1- FUNCTIONAL REQUIREMENTS
+1. Users shall search a community.
+2. Communities shall be found by help of semantic tags.
+3. Users shall create a community.
+4. Each community shall have a name, description and related semantic tags.
+5. Each community shall have a primitive post type.
+6. 
+
+
 **Authorization and Roles**
 > Each user must be authorised by the developer with specific authorization objects or roles. Roles are the set of authorization objects. Users can only perform specific operations which are defined in their roles or authorization settings.
 
