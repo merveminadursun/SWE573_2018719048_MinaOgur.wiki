@@ -103,5 +103,11 @@ Depending on the category of post, some other inputs will be visible.
 ### 3.2.4- Frequency/Severity of Failure
 * There can be no unhandled exceptions from incorrect user input. 
 
+### 3.2.5- Portability
+* The software should be portable. So moving from one OS to other OS does not create any problem and should not take more than 150 person-months.
+
+### 3.2.6- Usability
+* The training video about the application should be anough for users to handle basic functionalities of the system.
+
 ## 3.3- SYSTEM FEATURES
  ### 3.3.1- Community Guidelines
