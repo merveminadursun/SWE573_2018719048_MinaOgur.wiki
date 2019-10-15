@@ -9,6 +9,9 @@ System requires everyone to be at least 18 years old before they can create an a
 ## 1.3- INTENDED USE
 Staying connected with community members, discovering what is recently going on in the world, sharing and expressing their experiences, following improvements on their interests.
 # 2- OVERALL DESCRIPTION
+Purposeful community platform is a platform that allows to connect people sharing the same interests. In this platform people are able to visit communities, create communities, create posts for communities, create form layouts for community posts, publish/share/like/comment/report a post.
+In this platform, semantic tags have a crucial role to be quick availability for communities and posts and be found by interested users. Therefore, semantic tags must be stated carefully in reason.
+
 # 3- SYSTEM FEATURES AND REQUIREMENTS
 ## 3.1- FUNCTIONAL REQUIREMENTS
 **Authorization and Roles**
