@@ -3,3 +3,6 @@
 ![Creating a New Community Sequence](https://user-images.githubusercontent.com/55703285/67163733-2a6fae80-f37b-11e9-9596-b14803c97c48.jpg)
 
 ![Capture](https://user-images.githubusercontent.com/55703285/67163928-c0a4d400-f37d-11e9-97fd-99e5070a8a4f.PNG)
+
+
+![Capture2](https://user-images.githubusercontent.com/55703285/67165951-a544c380-f393-11e9-9a71-7af8b7f77a42.PNG)
