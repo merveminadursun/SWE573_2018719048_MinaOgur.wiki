@@ -24,9 +24,10 @@ In this platform, semantic tags have a crucial role to be quick availability for
 8. Community builder shall select following field types: URI, image, date, e-mail, GSM, text, multiple selection, audio, video, geolocation.
 9. A user shall join a community.
 10. A user shall create a post for a community if and only if the user has been accepted in that community.
-11. Community builders shall edit the community posts.
-12. Community builders and users shall report the community posts.
-13. Community builders and users shall report comments on a post.
+11. Each community shall have a primitive data type.
+12. Community builders shall edit the community posts.
+13. Community builders and users shall report the community posts.
+14. Community builders and users shall report comments on a post.
 
 
 **Authorization and Roles**
