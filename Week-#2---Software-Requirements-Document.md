@@ -19,9 +19,9 @@ In this platform, semantic tags have a crucial role to be quick availability for
 3. Users shall create a community if and only if the user is a community builder.
 4. Each community shall have a name, description and related semantic tags.
 5. Each community shall have a primitive post type.
-6. Each posts of a community shall inherit name, description and semantic tag data types.
-7. Community builder define the community specific data types of posts.
-8. Community builder shall select following data types: URI, image, date, e-mail, GSM, text, multiple selection, audio, video, geolocation.
+6. Each posts of a community shall inherit name, description and semantic tag from data types.
+7. Community builder shall define the community specific data types of posts.
+8. Community builder shall select following field types: URI, image, date, e-mail, GSM, text, multiple selection, audio, video, geolocation.
 9. A user shall join a community.
 10. A user shall create a post for a community if and only if the user has been accepted in that community.
 11. Community builders shall edit the community posts.
