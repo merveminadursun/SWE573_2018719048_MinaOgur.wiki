@@ -31,7 +31,7 @@ In this platform, semantic tags have a crucial role to be quick availability for
 
 
 **Authorization and Roles**
-> Each user must be authorised by the developer with specific authorization objects or roles. Roles are the set of authorization objects. Users can only perform specific operations which are defined in their roles or authorization settings.
+> Each user shall be authorised by the developer with specific authorization objects or roles. Roles shall be the set of authorization objects. Users shall only perform specific operations which are defined in their roles or authorization settings.
 
 Example:
 Authorization Objects Master Table
@@ -67,10 +67,10 @@ User and Roles Maintenance Table
 
 
 **Sign In and Login**
-> Each system user must sign in to use the software and they need a valid e-mail address to be a member. They must specify a unique user name and imponderous password to be signed in to the system and keep them to use while logining to the system afterwards. 
+> Each system user shall sign in to use the software and they need a valid e-mail address to be a member. They shall specify a unique user name and imponderous password to be signed in to the system and keep them to use while logining to the system afterwards. 
 
 **User Profile**
-> When users are signed in the system successfully, they are guieded to the user profile form page to input their personal data which are:
+> When users are signed in the system successfully, they shall be guieded to the user profile form page to input their personal data which are:
 * gender (mandatory)
 * birthday (mandatory)
 * location (mandatory)
@@ -78,11 +78,11 @@ User and Roles Maintenance Table
 * GSM
 * e-mail (sign in email address wil be shown as default)
 
-User account cannot be activated without filling mandatory inputs.
+User account shall be activated if and only if they fill mandatory inputs.
 
 **Post**
-> Only the users who are defined as a content builder in the system can build a post and share it.
-Followings are some sort of input areas which are expected to fill by users:
+> Only the users who are defined as a content builder in the system shall build a post and share it.
+Followings are some sort of input areas which shall be expected to fill by users:
 * Category (Academic / Thougth / News / Sales / Advertising etc )
 * Title
 * Audio
@@ -90,31 +90,31 @@ Followings are some sort of input areas which are expected to fill by users:
 * Image
 * Date-Time (filled with current datetime as default)
 
-Depending on the category of post, some other inputs will be visible.
+Depending on the category of post, some other inputs shall be visible.
 
 **Edit a Post**
-> Only the users who are authorized for editing in the system can edit information on posts.
+> Only the users who are authorized for editing in the system shall edit information on posts.
 
 **Recommending Topic**
-> If users fill area of interests informatin in user profile form page, related topic will be shown in recommended topic section. 
+> If users fill area of interests informatin in user profile form page, related topic shall be shown in recommended topic section. 
 
 **Report**
-> Users are able to report or spam posts or other user profiles that aren't following the [Community Guidelines](https://github.com/merveminadursun/SWE573_2018719048_MinaOgur/wiki/Software-Requirements-Document#331--community-guidelines).
+> Users shall be able to report or spam posts or other user profiles that aren't following the [Community Guidelines](https://github.com/merveminadursun/SWE573_2018719048_MinaOgur/wiki/Software-Requirements-Document#331--community-guidelines).
 
 **Direct Messages**
-> Users are able to send a direct message to another user who allowed to accept the receiving direct messages. A user cannot receive a direct messages from people who are blocked by him/her. 
+> Users shall be able to send a direct message to another user who allowed to accept the receiving direct messages. A user shall receive a direct messages from people who are not blocked by him/her. 
 
 **Block User**
-> Users are able to block another users if they do not want to view their posts.   
+> Users shall be able to block another users if they do not want to view their posts.   
  
 
 ## 3.2- NONFUNCTIONAL REQUIREMENTS
 ### 3.2.1- Security
-* If a customer has logged into our site and the session is idle for more than 10 minutes, automatically terminate the users session and log them off the system.
-* Users must change the initially assigned login password immediately after the first successful login. Moreover, the initial should never be reused.
+* If a customer has logged into our site and the session is idle for more than 10 minutes, automatically shall terminate the users session and log them off the system. 
+* Users shallchange the initially assigned login password immediately after the first successful login. Moreover, the initial should never be reused.
 
 ### 3.2.2- Performance 
-* Timeout duration for responses will bi maximum 3 minutes.
+* Timeout duration for responses shall be maximum 3 minutes.
 
 ### 3.2.3- Usability
 * The UI will be user-friendly and every web component (button, text boxes.. ) will be obvious to define intended use.
