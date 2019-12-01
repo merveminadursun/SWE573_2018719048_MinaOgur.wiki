@@ -5,7 +5,7 @@ This project will be developed for community to provide them with a social media
 * **rate** or **share** to posts
 * **subscribe** to other system users
 ## 1.2- INTENDED AUDIENCE
-System requires everyone to be at least 18 years old before they can create an account.
+System shall require everyone to be at least 18 years old before they can create an account.
 ## 1.3- INTENDED USE
 Staying connected with community members, discovering what is recently going on in the world, sharing and expressing their experiences, following improvements on their interests.
 # 2- OVERALL DESCRIPTION
