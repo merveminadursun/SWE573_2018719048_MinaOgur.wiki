@@ -6,3 +6,17 @@
 
 
 ![Capture2](https://user-images.githubusercontent.com/55703285/67165951-a544c380-f393-11e9-9a71-7af8b7f77a42.PNG)
+
+
+# USE CASE DIAGRAMS
+![image](https://user-images.githubusercontent.com/55703285/69917110-a1688e80-1473-11ea-8f90-a59aaf03dad4.png)
+
+![image](https://user-images.githubusercontent.com/55703285/69917113-a594ac00-1473-11ea-89c9-e1046513624e.png)
+
+![image](https://user-images.githubusercontent.com/55703285/69917118-af1e1400-1473-11ea-9a33-1755a2a7fea9.png)
+
+![image](https://user-images.githubusercontent.com/55703285/69917123-b5ac8b80-1473-11ea-92ad-e6203b652c5b.png)
+
+![image](https://user-images.githubusercontent.com/55703285/69917125-ba713f80-1473-11ea-80db-b6adae1f44d5.png)
+
+![image](https://user-images.githubusercontent.com/55703285/69917127-bf35f380-1473-11ea-917a-64bb00bfc670.png)
