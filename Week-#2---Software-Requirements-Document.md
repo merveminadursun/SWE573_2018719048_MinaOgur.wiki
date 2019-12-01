@@ -16,7 +16,7 @@ In this platform, semantic tags have a crucial role to be quick availability for
 ## 3.1- FUNCTIONAL REQUIREMENTS
 1. Users shall search a community.
 2. Communities shall be found by help of semantic tags.
-3. Users shall create a community if and only if the user is a community builder.
+3. Users shall create a community if and only if the user is a community builder. For more information, please read **3.1.1 Authorization and Roles**.
 4. Each community shall have a name, description and related semantic tags.
 5. Each community shall have a primitive post type.
 6. Each posts of a community shall inherit name, description and semantic tag from data types.
@@ -28,9 +28,14 @@ In this platform, semantic tags have a crucial role to be quick availability for
 12. Community builders shall edit the community posts.
 13. Community builders and users shall report the community posts.
 14. Community builders and users shall report comments on a post.
+15. Enumerated types shall be available and user shall define user-specific enumerated fields.
+16. Community owners shall deactivate their communities.
+17. Community owners shall decide whether everyone allowed for joining to the community.
+18. Community owners shall decide their own user-specific semantic tags.
+19. Users shall edit data types and posts.
+20. Users shall navigate to related wiki pages of communities semantic tags.
 
-
-**Authorization and Roles**
+### 3.1.1- Authorization and Roles
 > Each user shall be authorised by the developer with specific authorization objects or roles. Roles shall be the set of authorization objects. Users shall only perform specific operations which are defined in their roles or authorization settings.
 
 Example:
