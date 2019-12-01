@@ -71,10 +71,10 @@ User and Roles Maintenance Table
 | user1 | ROLE_BUILDER |
 
 
-**Sign In and Login**
+### 3.1.2- Sign In and Login
 > Each system user shall sign in to use the software and they need a valid e-mail address to be a member. They shall specify a unique user name and imponderous password to be signed in to the system and keep them to use while logining to the system afterwards. 
 
-**User Profile**
+### 3.1.3- User Profile
 > When users are signed in the system successfully, they shall be guieded to the user profile form page to input their personal data which are:
 * gender (mandatory)
 * birthday (mandatory)
@@ -85,7 +85,7 @@ User and Roles Maintenance Table
 
 User account shall be activated if and only if they fill mandatory inputs.
 
-**Post**
+### 3.1.4- Post
 > Only the users who are defined as a content builder in the system shall build a post and share it.
 Followings are some sort of input areas which shall be expected to fill by users:
 * Category (Academic / Thougth / News / Sales / Advertising etc )
@@ -97,19 +97,19 @@ Followings are some sort of input areas which shall be expected to fill by users
 
 Depending on the category of post, some other inputs shall be visible.
 
-**Edit a Post**
+### 3.1.5- Edit a Post
 > Only the users who are authorized for editing in the system shall edit information on posts.
 
-**Recommending Topic**
+### 3.1.6- Recommending Topic
 > If users fill area of interests informatin in user profile form page, related topic shall be shown in recommended topic section. 
 
-**Report**
+### 3.1.7- Report
 > Users shall be able to report or spam posts or other user profiles that aren't following the [Community Guidelines](https://github.com/merveminadursun/SWE573_2018719048_MinaOgur/wiki/Software-Requirements-Document#331--community-guidelines).
 
-**Direct Messages**
+### 3.1.8- Direct Messages
 > Users shall be able to send a direct message to another user who allowed to accept the receiving direct messages. A user shall receive a direct messages from people who are not blocked by him/her. 
 
-**Block User**
+### 3.1.9- Block User
 > Users shall be able to block another users if they do not want to view their posts.   
  
 
