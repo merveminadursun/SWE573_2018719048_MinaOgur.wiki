@@ -101,7 +101,7 @@ Depending on the category of post, some other inputs shall be visible.
 > Only the users who are authorized for editing in the system shall edit information on posts.
 
 ### 3.1.6- Recommending Topic
-> If users fill area of interests informatin in user profile form page, related topic shall be shown in recommended topic section. 
+> If users fill area of interests information in user profile form page, related topic shall be shown in recommended topic section. 
 
 ### 3.1.7- Report
 > Users shall be able to report or spam posts or other user profiles that aren't following the [Community Guidelines](https://github.com/merveminadursun/SWE573_2018719048_MinaOgur/wiki/Software-Requirements-Document#331--community-guidelines).
