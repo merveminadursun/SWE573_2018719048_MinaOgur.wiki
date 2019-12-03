@@ -20,3 +20,8 @@
 ![image](https://user-images.githubusercontent.com/55703285/69917125-ba713f80-1473-11ea-80db-b6adae1f44d5.png)
 
 ![image](https://user-images.githubusercontent.com/55703285/69917127-bf35f380-1473-11ea-917a-64bb00bfc670.png)
+
+# SEQUENCE DIAGRAM
+
+![image](https://user-images.githubusercontent.com/55703285/70057223-d567bf00-15ed-11ea-895a-e711862dcd04.png)
+
